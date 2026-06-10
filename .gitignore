@@ -1,0 +1,20 @@
+# Python / Jupyter local artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Training outputs are reproducible and can be very large/noisy.
+# Keep curated summaries such as CPU_DIAGNOSTIC_RESULT.md in git instead.
+results_ver11r*/
+
+# Local environment files
+.env
+.env.*
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
